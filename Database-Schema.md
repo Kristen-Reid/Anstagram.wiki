@@ -13,6 +13,7 @@
 | image-url       | Varchar  |             |
 
 
+## Posts Table
 | Column     | DataType  | Details     |
 |------------|-----------|-------------|
 | SerialId   | Int       | Pk Not Null |
@@ -23,6 +24,7 @@
 | user_id H  | Int       | Not Null Fk |
 
 
+## Comments Table
 | Column      | DataType | Details     |
 |-------------|----------|-------------|
 | SerialId    | Int      | Pk Not Null |
@@ -31,6 +33,7 @@
 | post_id     | Int      | Not Null Fk |
 
 
+## Likes Table
 | Column  | DataType | Details     |
 |---------|----------|-------------|
 | user_id | Int      | Not Null Fk |
