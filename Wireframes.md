@@ -8,7 +8,8 @@
 ![wireframe 4](https://user-images.githubusercontent.com/93681006/167535214-97bcb0d0-a9ea-4457-9d05-acee23199a65.jpg)
 
 # Home Page/Feed
-![wireframe 3](https://user-images.githubusercontent.com/93681006/167535287-a965d21f-d13d-4028-bbf9-136ac3f6218d.jpg)
+![wireframe 7](https://user-images.githubusercontent.com/93681006/167668860-fb3705b8-9f7d-4c99-be3e-eaca76d6c903.jpg)
+
 
 # Profile
 ![wireframe](https://user-images.githubusercontent.com/93681006/167535403-c21beea1-4955-45a2-a8e2-29f8e44766f9.jpg)
