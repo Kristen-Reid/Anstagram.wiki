@@ -1,5 +1,5 @@
 
-![drawSQL-export-2022-05-10_12_09](https://user-images.githubusercontent.com/93681006/167674052-7c6a4a88-bb7b-4263-af97-d1d5d830b939.png)
+![drawSQL-export-2022-05-10_13_30](https://user-images.githubusercontent.com/93681006/167688013-68271c2d-abad-49ac-b49f-4ea75447c924.png)
 
 
 ## Users Table
@@ -9,6 +9,7 @@
 | username        | Varchar  | Not Null    |
 | email           | Varchar  | Not Null    |
 | hashed_password | Varchar  | Not Null    |
+| full_name       | Varchar  | Not Null    |           
 | description     | Text     |             |
 | image-url       | Varchar  |             |
 
