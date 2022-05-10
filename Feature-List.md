@@ -1,6 +1,6 @@
 # Feature List
 
-[Anstagram] is a clone of Instagram. Anstagram is where anime lovers can share posts/images/gifs from their favorite animes with each other!
+Anstagram is a clone of Instagram. Anstagram is where anime lovers can share posts/images/gifs from their favorite anime shows with each other!
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
