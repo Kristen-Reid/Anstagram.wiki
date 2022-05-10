@@ -1,6 +1,6 @@
 # User Stories
 
-## Users
+# Users
 
 ### Sign Up
 
@@ -39,97 +39,112 @@
       * So that I can easily log out to keep my information secure.
 
 # Posts/Images
-## Post Image/Post
-* As a user I want to be able to post images/post/gifs, and I want to be able to share my experiences.
+## Post Post/Image
+* As a user I want to be able to post images/gifs with a description, and I want to be able to share my experiences.
+
+### Acceptance Criteria:
+  * Users can click on the new post icon at the navigation bar to start creating a post.
+  * After filling out the appropriate information, a user can click on the submit button to create the post.
+
+## Read Post/Image
+* As a logged in user I want to be able to see my own as well as other users' images/posts. I want to be able to see what moments and events that other users are sharing as well as other users can see what moments and events I am sharing.
+
+### Acceptance Criteria:
+* Users can go to to the home page upon login where they can view recent posts from the people they follow.
+* Users can go to their own profile to view their own posts.
+* Users can go to another user's profile to view their posts.
+
+## Update Post/Image
+* As a user I want to be able to edit my own Images/posts.
+
 ### Acceptance Criteria
-  * There will be a button on the nav bar so when I click it, it will bring me to the form component that will have the necessary inputs for me to create a post.
-  * In the modal/component there will be a button for me to submit my post with an image and description.
-  * The inputs for images and the description will be required, if they are left empty error messages will appear above the form.
-  * To exit out of the form page without submitting there will be a home button for me to exit out of the form modal/component, or you can click out of the modal.
+* On their created post, users can click on a button that allows them to post to their profile page.
+* After clicking the button, users will see a form where they can edit the description of their post.
+* Users can submit their with the submit button after applying their changes.
 
-### Add Funds
+## Delete Post/Image
+* As a user I want to be able to delete Images/posts I have made in case I had accidentally posted the wrong image or just no longer want that post.
 
-* As a logged in user, I want to be able to add funds to my wallet.
-    * I can specify a dollar amount and deposit funds.
-      * So that I can have money to buy stocks
+### Acceptance Criteria:
+* On posts that a user creates, users can click on a button that allows them to delete the post.
+* After clicking on the confirmation button, the post will be deleted from the application.
 
-### Viewing Wallet Balance
+# Comments
+## Create Comments
+* As a logged in user, I would like to click on a photo and see an empty text area underneath it where I can type out my comment and submit it.
 
-* As a logged in user, I want to be able to view my available wallet balance.
-    * I can see my current available balance in my wallet.
-      * So that I can see how much available funds I have.
+### Acceptance Criteria:
+* On each post, users can click on the comment input below each post card to start their comment.
+* After filling out the appropriate information, a user can click on the submit button to create the comment.
 
-### add funds or withdraw funds from wallet
+## Read Comments
+* As a logged-in user, I would like to be able to view the comments that people leave on my posts and other users’ posts, so that I can see their reactions and opinions.
 
-* As a logged in user, I want to be able to edit my Wallet balance by clicking a manage balance button.
-    * I can click "Manage Balance" to deposit or withdraw funds from my wallet.
-      * So that I can cash out my earnings or add more funds to buy stocks
-
-### Cash out available balance
-
-* As a logged in user, I want to be able to cash out my wallet by clicking a ‘Cash Out’ button.
-    * I can click "Cash Out" to immediately cash out my available balance.
-      * So that I can buy lambos with my earnings.
-
-## Asset
-
-### create order/buy stocks
-
-* As a logged in user, I want to be able to buy stocks..
-    * I can specify a number of shares to purchase for a given stock as long as I have enough available funds.
-      * So that I can buy stocks and become rich.
-
-### Viewing owned assets
-
-* As a logged in user, I want to be able to view my owned assets in my portfolio.
-    * I can see a list of my owned assets.
-      * selecting an asset will bring up the asset detail page with information on the stock.
-
-### Update owned assets
-
-* As a logged in user, I want to be able to buy more of a single stock or sell a portion of my owned shares. 
-    * I can purchase more shares with my available balance or sell a portion of my owned shares.
-      * So that I can liquidate my position in certain stocks, or purchase more.
-
-### Cash out entire balance of an owned asset
-
-* As a logged in user, I want to be able to cash out my position in a single stock by clicking a ‘Cash Out’ button.
-    * I can click "Cash Out" to immediately cash out the total value of a single asset owned to my available balance.
-      * So that I can minimize my losses or cash out my earnings.
-
-## Live Dashboard
-
-### View live dashboard
-
-* As a logged in user, I want to be able to view a live dashboard of available stocks.
-    * I can view a live graph of my portfolio balance, as well as a list of assets.
-      * So that I can monitor my portfolio and view other assets easily in one place.
+### Acceptance Criteria:
+* Underneath a post/image in the feed, there is a section for comments, where I can read the comments left by other users.
+* On an post’s details page, there is a section for comments, where I can read the comments left by other users.
 
 
-## Search
+## Delete comment(s) on a Post/Image
+* As a logged in user, I would like to delete comments that I have posted.
 
-### make a search
+### Acceptance Criteria:
+* On the post where the comment is located, users can click on a button next to their comment that allows them to delete the post.
+* After clicking on the confirmation button, the post will be deleted from the post.
 
-* As a logged in user, I want to be able to search for specific assets and quickly sort through a list of results.
-    * I can enter a search term in the search bar that will return results of stocks matching the term.
-      * So that I can easily find stocks to purchase or watch.
 
-## WatchList
+# Likes (Coming Soon)
+## Like Posts/Images
+* As a logged in user, I want to like my favorite Posts/Images.
 
-### view watchlist
+### Acceptance Criteria: 
+* I can see a clickable hollowed icon that is viewable below a post/image in any list feed.
+* When the icon is clicked, the post/image will be set as liked and the icon becomes filled.
 
-* As a logged in user, I want to be able to see my own watchlist
-    * I can see assets on my watchlist and click them to bring up their detail page.
-      * So that I can monitor stocks I am interested in.
 
-### add asset to watchlist
+## Unlike Posts/Images
+* As a logged in user, I want to unlike my liked images.
 
-* As a logged in user, I want to be able to add an asset to my watchlist
-    * I can add an asset to my watchlist from the asset detail page.
-      * So that I can monitor stocks I am interested in.
+### Acceptance Criteria:
+* I can see a clickable filled icon that is viewable below an image in any list feed, if I have like that post/image.
+* When I click the icon, the post's/image’s liked status is returned to default status, and the icon will become hollowed.
 
-### remove asset from watchlist
 
-* As a logged in user, I want to be able remove an asset from my watchlist
-    * I can remove an asset from my watchlist.
-      * So that I can stop monitoring an asset.
+## View Liked Posts/Images
+* As a logged in user, I want to view all of my liked posts/images.
+
+### Acceptance Criteria:
+* I can view all of my liked images from a favorites folder.
+* The folder will display a list feed of all posts/images that I've liked and will be indicated with the filled in icon button.
+
+## Logged Out User
+* As a logged out user, I can see the opportunity to like favorite images, however I cannot like any images.
+
+### Acceptance Criteria: 
+* I can see an empty icon to click and like a  post/image. If I click the icon button I am prompted to the login/signup form/modal.
+
+
+# Follows/Feed (Coming Soon)
+## Follow
+* As a registered user, I want to be able to follow other users.
+
+### Acceptance Criteria: 
+* On the user's page that logged in user wants to follow, the logged in user can click on a button to follow another user.
+* The button will update from "Follow" to "Following."
+
+
+## Unfollow
+* As a registered user, I want to be able to unfollow other users.
+
+### Acceptance Criteria:
+* On the user's page that users want to follow, users can click on a button to unfollow another user.
+* The button will update from "Following" to "Follow."
+
+
+## Following Feed
+* As a logged in user, I would like for my Following Feed to only consist of posts/images from people that I follow.
+* As a non-logged in user, this feed would be inaccessible to me so I would to be prompted to sign-up or log-in.
+
+### Acceptance Criteria: 
+* Following Feed button should take me to a feed with recent photos from users that I follow.
+* Following Feed button would pop up a modal asking to sign-up or log-in if I am not logged in.
