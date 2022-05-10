@@ -1,6 +1,4 @@
-# `User Stories`
-
-# Users
+# `Users`
 
 ### Sign Up
 
@@ -38,7 +36,7 @@
     * I can log out of my account and be redirected to the login page.
       * So that I can easily log out to keep my information secure.
 
-# Posts/Images
+# `Posts/Images`
 ## Post Post/Image
 * As a user I want to be able to post images/gifs with a description, and I want to be able to share my experiences.
 
@@ -69,7 +67,7 @@
 * On posts that a user creates, users can click on a button that allows them to delete the post.
 * After clicking on the confirmation button, the post will be deleted from the application.
 
-# Comments
+# `Comments`
 ## Create Comments
 * As a logged in user, I would like to click on a photo and see an empty text area underneath it where I can type out my comment and submit it.
 
@@ -93,7 +91,7 @@
 * After clicking on the confirmation button, the post will be deleted from the post.
 
 
-# Likes (Coming Soon)
+# `Likes (Coming Soon)`
 ## Like Posts/Images
 * As a logged in user, I want to like my favorite Posts/Images.
 
@@ -124,7 +122,7 @@
 * I can see an empty icon to click and like a  post/image. If I click the icon button I am prompted to the login/signup form/modal.
 
 
-# Follows/Feed (Coming Soon)
+# `Follows/Feed (Coming Soon)`
 ## Follow
 * As a registered user, I want to be able to follow other users.
 
