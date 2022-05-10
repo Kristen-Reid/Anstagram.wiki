@@ -38,13 +38,14 @@
     * I can log out of my account and be redirected to the login page.
       * So that I can easily log out to keep my information secure.
 
+# Posts/Images
 ## Post Image/Post
 * As a user I want to be able to post images/post/gifs, and I want to be able to share my experiences.
 ### Acceptance Criteria
-* There will be a button on the nav bar so when I click it, it will bring me to the form component that will have the necessary inputs for me to create a post.
-* In the modal/component there will be a button for me to submit my post with an image and description.
-* The inputs for images and the description will be required, if they are left empty error messages will appear above the form.
-* To exit out of the form page without submitting there will be a home button for me to exit out of the form modal/component, or you can click out of the modal.
+  * There will be a button on the nav bar so when I click it, it will bring me to the form component that will have the necessary inputs for me to create a post.
+  * In the modal/component there will be a button for me to submit my post with an image and description.
+  * The inputs for images and the description will be required, if they are left empty error messages will appear above the form.
+  * To exit out of the form page without submitting there will be a home button for me to exit out of the form modal/component, or you can click out of the modal.
 
 ### Add Funds
 
