@@ -1,6 +1,6 @@
 # Feature List
 
-[To the Moon] is a clone of Robinhood application and is for registered users to invest in different stock options.
+[Anstagram] is a clone of Instagram. Anstagram is where anime lovers can share posts/images/gifs from their favorite animes with each other!
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
