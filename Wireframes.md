@@ -7,9 +7,8 @@
 # Splash Page
 ![wireframe 4](https://user-images.githubusercontent.com/93681006/167535214-97bcb0d0-a9ea-4457-9d05-acee23199a65.jpg)
 
-# Home Page/F
+# Home Page/Feed
 ![wireframe 3](https://user-images.githubusercontent.com/93681006/167669898-48553b60-057e-4d30-b7f2-98c0e0cf4423.jpg)
-eed
 
 
 # Profile
